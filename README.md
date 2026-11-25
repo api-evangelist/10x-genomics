@@ -80,8 +80,8 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [10X Genomics Domain Security](https://apis.io/security/10x-genomics/10x-genomics-domain-security/)
-- [10X Genomics Vulnerability Disclosure](https://apis.io/security/10x-genomics/10x-genomics-vulnerability-disclosure/)
+- [10x Genomics Domain Security](https://apis.io/security/10x-genomics/10x-genomics-domain-security/)
+- [10x Genomics Vulnerability Disclosure](https://apis.io/security/10x-genomics/10x-genomics-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -98,16 +98,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 17.6** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -132,6 +132,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 15.6** — Health
 
